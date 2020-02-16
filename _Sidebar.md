@@ -11,4 +11,4 @@
     - [Using Search](https://github.com/Joshua-Chiu/PGDBWebServer/wiki)
 - **Other**
     - [Code of Conduct](https://github.com/Joshua-Chiu/PGDBWebServer/wiki/Code-of-Conduct)
-    - [Miscellaneous Notes](https://github.com/Joshua-Chiu/PGDBWebServer/wiki)
+    - [Miscellaneous Notes](https://github.com/Joshua-Chiu/PGDBWebServer/wiki/Helpful-Information)
