@@ -1,14 +1,14 @@
 - **[Home](https://github.com/Joshua-Chiu/PGDBWebServer/wiki)**
 - **Deployment**
-    - [Dependencies](https://github.com/Joshua-Chiu/PGDBWebServer/wiki)
+    - [Dependencies](https://github.com/Joshua-Chiu/PGDBWebServer/wiki/Deployment-Server-Dependencies)
     - [Installation](https://github.com/Joshua-Chiu/PGDBWebServer/wiki/Deployment-Server-Installation)
-    - [Getting Started](https://github.com/Joshua-Chiu/PGDBWebServer/wiki)
+    - [Getting Started](https://github.com/Joshua-Chiu/PGDBWebServer/wiki/Getting-Started)
 - **Development**
-    - [Dependencies](https://github.com/Joshua-Chiu/PGDBWebServer/wiki)
+    - [Dependencies](https://github.com/Joshua-Chiu/PGDBWebServer/wiki/Development-Server-Dependencies)
     - [Installation](https://github.com/Joshua-Chiu/PGDBWebServer/wiki/Development-Server-Installation)
-    - [Configurations](https://github.com/Joshua-Chiu/PGDBWebServer/wiki/Deployment-Server-Configuration)
+    - [Configurations](https://github.com/Joshua-Chiu/PGDBWebServer/wiki/Development-Server-Configuration)
 - **Search**
-    - [Using Search](https://github.com/Joshua-Chiu/PGDBWebServer/wiki)
+    - [Using Search](https://github.com/Joshua-Chiu/PGDBWebServer/wiki/Using-Search)
 - **Other**
     - [Code of Conduct](https://github.com/Joshua-Chiu/PGDBWebServer/wiki/Code-of-Conduct)
     - [Miscellaneous Notes](https://github.com/Joshua-Chiu/PGDBWebServer/wiki/Helpful-Information)

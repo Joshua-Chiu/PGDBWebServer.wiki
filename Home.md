@@ -1,5 +1,1 @@
-### Development Server Installation
-
-Gunicorn
-MySQL Secure Installation
-DDclient
+Welcome to the Point Grey Database wiki.
