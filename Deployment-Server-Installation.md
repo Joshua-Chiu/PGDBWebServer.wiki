@@ -139,6 +139,8 @@ ExecStart=/etc/PGDBWebServer/venv/bin/gunicorn \
 WantedBy=multi-user.target
 ```
 
+Ensure the line `User=pgdb` is replaced with the correct user in your setup
+
 Press the `esc` key to exit insert mode.
 Press the `:` then the `w` then the `q` key.
 
