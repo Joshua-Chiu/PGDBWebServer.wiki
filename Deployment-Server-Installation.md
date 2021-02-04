@@ -128,8 +128,8 @@ After=network.target
 [Service]
 User=pgdb
 Group=www-data
-WorkingDirectory=/etc/PGDBWebServer
-ExecStart=/etc/PGDBWebServer/venv/bin/gunicorn \
+WorkingDirectory=/opt/PGDBWebServer
+ExecStart=/opt/PGDBWebServer/venv/bin/gunicorn \
           --access-logfile - \
           --workers 3 \
           --bind unix:/run/gunicorn.sock \
