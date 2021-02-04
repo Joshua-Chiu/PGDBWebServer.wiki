@@ -50,7 +50,7 @@ Enter the root password
 
 ```
 CREATE USER 'pgadmin'@'localhost' IDENTIFIED BY '2.71828'; 
-GRANT ALL PRIVILEGES ON *.* TO 'pgadmin'localhost'; 
+GRANT ALL PRIVILEGES ON *.* TO 'pgadmin'@'localhost'; 
 CREATE DATABASE PGDB;
 ```
 
