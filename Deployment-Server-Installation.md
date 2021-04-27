@@ -237,3 +237,47 @@ ufw delete allow 8000
 ufw allow 'Nginx Full'
 ```
 
+Ensure that the firewall does not interfere with the normal operation of the database. This can be checked by access the site by the specific ip address.
+
+# Setup DDclient
+
+Setup `ddclient` to resolve a domain to this device. Start by installing with `apt install ddclient`
+
+Select Other as the ddns provider
+![image](https://user-images.githubusercontent.com/32609753/116193024-8db26d80-a6e3-11eb-9caf-7ca809cee34d.png)
+
+The current service that is used for ddns is `api.dynu.com`
+![image](https://user-images.githubusercontent.com/32609753/116193938-00701880-a6e5-11eb-887b-497322be7767.png)
+
+Which uses the dyndns2 protocol 
+![image](https://user-images.githubusercontent.com/32609753/116193980-0c5bda80-a6e5-11eb-85d4-258b352a1ec0.png)
+
+Enter the username and password for the service. 
+![image](https://user-images.githubusercontent.com/32609753/116194012-1aa9f680-a6e5-11eb-8ac3-d1749abcdef4.png)
+
+The service that should be updated is `eth0` as that is the address within the local LAN network
+![image](https://user-images.githubusercontent.com/32609753/116194173-547afd00-a6e5-11eb-89c7-148a74133946.png)
+
+Enter the domain name
+![image](https://user-images.githubusercontent.com/32609753/116194222-665ca000-a6e5-11eb-8aee-14853975cd4d.png)
+
+This setup should now be completed. Run 
+
+`ddclient -daemon=0 -debug -verbose -noquiet`
+
+and confirm the last lines of the output is similar to the following
+
+```
+DEBUG:    get_ip: using if, eth0 reports XXX.XXX.XXX.XXX
+SUCCESS:  domain.freeddns.org: skipped: IP address was already set to XXX.XXX.XXX.XXX.
+```
+
+Go to another computer on the network and enter the domain. It should welcome you to the login page. 
+
+
+
+
+
+
+
+
