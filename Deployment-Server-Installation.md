@@ -12,7 +12,7 @@ You need to enter the root password.
 
 ### Install the dependencies
 
-```sudo apt install vim git python3-pip python3-dev libmariadb-dev mariadb-server postgresql-contrib```
+```sudo apt install vim git python3-pip python3-dev libmariadb-dev mariadb-server net-tools```
 
 ### Set the directory
 Change directories into /opt by running the command
@@ -79,7 +79,7 @@ python manage.py defaultGroups
 python manage.py runserver 0.0.0.0:80 
 ```
 
-Checkpoint: Check to make sure that everything is working so far by going to the ip address (`Hostname -I`) of the server in a web browser on another machine. 
+Checkpoint: Check to make sure that everything is working so far by going to the ip address (`hostname -I`) of the server in a web browser on another machine. 
 
 Terminate the Server with `ctrl` + `c`.
 
@@ -166,9 +166,9 @@ Output should be
 
 If the systemctl status command indicated that an error occurred or if you do not find the gunicorn.sock file in the directory, it’s an indication that the Gunicorn socket was not able to be created correctly. Check the Gunicorn socket’s logs by typing:
 
-sudo journalctl -u gunicorn.socket
+`sudo journalctl -u gunicorn.socket`
 
-Take another look at your /etc/systemd/system/gunicorn.socket file to fix any problems before continuing.
+Take another look at your `/etc/systemd/system/gunicorn.socket` file to fix any problems before continuing.
 
 ### Reload all the processes
 
@@ -187,7 +187,7 @@ Press the `i` key to go into insert mode and paste in the following
 ```
 server {
     listen 80;
-    # server_name;
+    server_name _;
 
     location = /favicon.ico { access_log off; log_not_found off; }
     location /static/ {
@@ -213,6 +213,12 @@ Press the `:` then the `w` then the `q` key.
 `sudo nginx -t`
 
 ### Restart NGINX
+
+Change directories by running `cd /etc/nginx/sites-enabled`
+
+Remove the default site: `rm default`
+
+Restart the service
 
 `sudo systemctl restart nginx`
 
