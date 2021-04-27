@@ -24,6 +24,12 @@ Clone the github repository
 
 ```git clone https://github.com/Joshua-Chiu/PGDBWebServer```
 
+Get the client_secret files. You will need access to the PGDB web configuration
+
+Check if you have access by logging into github and checking this [link](https://github.com/pgdb/ServerConfig/invitations)
+
+```git submodule update --init --recursive```
+
 Enter your github username and password if necessary
 
 ### Set the directory
