@@ -14,6 +14,8 @@ You need to enter the root password.
 
 ```sudo apt install vim git python3-pip python3-dev libmariadb-dev mariadb-server net-tools```
 
+Note: You may need to install sudo with `apt install sudo`.
+
 ### Set the directory
 Change directories into /opt by running the command
 
@@ -271,6 +273,41 @@ and confirm the last lines of the output is similar to the following
 DEBUG:    get_ip: using if, eth0 reports XXX.XXX.XXX.XXX
 SUCCESS:  domain.freeddns.org: skipped: IP address was already set to XXX.XXX.XXX.XXX.
 ```
+
+If it reports undefined: run the command `sudo ifconfig`.
+
+Identify the block that contains the local ip address (192.168.X.X or 10.32.XXX.XXX).
+
+```
+eno1: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet **IP_ADDRESS**  netmask 255.255.240.0  broadcast 10.32.207.255
+        inet6 fe80::fab1:56ff:febd:be0d  prefixlen 64  scopeid 0x20<link>
+        ether f8:b1:56:bd:be:0d  txqueuelen 1000  (Ethernet)
+        RX packets 607232  bytes 358981988 (342.3 MiB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 24401  bytes 2900339 (2.7 MiB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+        device interrupt 20  memory 0xf7c00000-f7c20000 
+```
+
+Notice that the block starts with `eno1`.
+
+Open the ddclient config with `vim /etc/ddclient.conf`.
+
+Press the `i` key to enter insert mode
+
+Change the line that reads `use=if, if=eth0` to `use=if, if=eno1`, or whatever the identified interface was.
+
+
+Press the `esc` key to exit insert mode.
+Press the `:` then the `w` then the `q` key.
+
+Run `ddclient -daemon=0 -debug -verbose -noquiet`
+
+
+When it reports success, run the service as a daemon with `/usr/sbin/ddclient -daemon 300 -syslog`.
+
+
 
 Go to another computer on the network and enter the domain. It should welcome you to the login page. 
 
