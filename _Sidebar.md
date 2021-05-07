@@ -3,6 +3,7 @@
     - [Dependencies](https://github.com/Joshua-Chiu/PGDBWebServer/wiki/Deployment-Server-Dependencies)
     - [Installation](https://github.com/Joshua-Chiu/PGDBWebServer/wiki/Deployment-Server-Installation)
     - [Getting Started](https://github.com/Joshua-Chiu/PGDBWebServer/wiki/Getting-Started)
+    - [Deploying Updates](https://github.com/Joshua-Chiu/PGDBWebServer/wiki/Deployment-Server-Updates)
 - **Development**
     - [Dependencies](https://github.com/Joshua-Chiu/PGDBWebServer/wiki/Development-Server-Dependencies)
     - [Installation](https://github.com/Joshua-Chiu/PGDBWebServer/wiki/Development-Server-Installation)
